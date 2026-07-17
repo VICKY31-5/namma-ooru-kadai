@@ -1,0 +1,995 @@
+<!DOCTYPE html>  <html lang="en">  <head>  <meta charset="UTF-8">  
+
+<meta name="viewport"  
+    content="width=device-width, initial-scale=1.0">  
+
+<link rel="stylesheet"  
+    href="style.css">  
+
+<title>Namma Ooru Kadai</title>
+
+</head>  <body>  <!-- ===============================  
+     HEADER  
+================================ -->  
+
+<header>  
+
+    <div class="logo">
+    <img src="logo.png" alt="Namma Ooru Kadai Logo">
+
+    <div class="logo-text">
+        <h2>NAMMA OORU KADAI</h2>
+        <p>⚡ 10–20 Min Delivery</p>
+    </div>
+</div>
+
+
+    <nav>  
+
+        <a href="#">  
+            Home  
+        </a>  
+
+
+        <a href="#food">  
+            Food  
+        </a>  
+
+
+        <a href="#shops">  
+            Shops  
+        </a>  
+
+
+        <a href="#login">  
+            👤 Login  
+        </a>  
+
+
+        <a href="#cart">  
+            🛒 Cart  
+            (<span id="cartCount">0</span>)  
+        </a>  
+
+    </nav>  
+
+</header>  
+
+
+
+<!-- ===============================  
+     HERO SECTION  
+================================ -->  
+
+<section class="hero">  
+
+    <div class="hero-content">  
+
+
+        <p class="delivery">  
+            ⚡ 10–20 MINUTES DELIVERY  
+        </p>  
+
+
+        <h1>  
+
+            Hot & Fresh Food  
+
+            <br>  
+
+            <span>  
+                At Your Doorstep  
+            </span>  
+
+        </h1>  
+
+
+        <p>  
+            Namma Ooru • Namma Kadai • Namma Food 🍔  
+        </p>  
+
+
+        <a href="#shops"  
+            class="btn">  
+
+            🍔 Order Now  
+
+        </a>  
+
+
+    </div>  
+
+</section>  
+
+
+
+<!-- ===============================  
+     SEARCH SECTION  
+================================ -->  
+
+<section class="search-section">  
+
+
+    <h2>  
+        🔍 Find Your Favourite Food  
+    </h2>  
+
+
+    <input  
+
+        type="text"  
+
+        id="searchInput"  
+
+        placeholder="Search food..."  
+
+    >  
+
+
+</section>  
+
+
+
+<!-- ===============================  
+     CATEGORIES  
+================================ -->  
+
+<section class="categories">  
+
+
+    <h2>  
+        Explore Categories  
+    </h2>  
+
+
+    <div class="category-list">  
+
+
+        <div class="category">  
+            🍔  
+            <br>  
+            Burgers  
+        </div>  
+
+
+        <div class="category">  
+            🍕  
+            <br>  
+            Pizza  
+        </div>  
+
+
+        <div class="category">  
+            🍛  
+            <br>  
+            Meals  
+        </div>  
+
+
+        <div class="category">  
+            🥤  
+            <br>  
+            Drinks  
+        </div>  
+
+
+        <div class="category">  
+            🫓  
+            <br>  
+            Parotta  
+        </div>  
+
+
+        <div class="category">  
+            🫓  
+            <br>  
+            Chappathi  
+        </div>  
+
+
+        <div class="category">  
+            🥞  
+            <br>  
+            Dosai  
+        </div>  
+
+
+        <div class="category">  
+            🍽️  
+            <br>  
+            Idly  
+        </div>  
+
+
+        <div class="category">  
+            🍜  
+            <br>  
+            Idiyappam  
+        </div>  
+
+
+        <div class="category">  
+            🍗🍚  
+            <br>  
+            Chicken Biriyani  
+        </div>  
+
+
+        <div class="category">  
+            🍚  
+            <br>  
+            Veg Biryani  
+        </div>  
+
+
+        <div class="category">  
+            🍗🍚  
+            <br>  
+            Chicken Rice  
+        </div>  
+
+
+        <div class="category">  
+            🍜🍗  
+            <br>  
+            Chicken Noodles  
+        </div>  
+
+
+    </div>  
+
+</section>  
+
+
+
+<!-- ===============================  
+     SHOPS SECTION  
+================================ -->  
+
+<section  
+    class="shops"  
+    id="shops">  
+
+
+    <h2>  
+        🏪 Nearby Shops  
+    </h2>  
+
+
+    <div class="shop-list">  
+
+
+        <div class="shop-card">  
+
+
+            <div class="shop-icon">  
+                🏪  
+            </div>  
+
+
+            <h3>  
+                ARABU HOTEL  
+            </h3>  
+
+
+            <p>  
+                🍛 South Indian  
+                •  
+                🍗 Non-Veg  
+            </p>  
+
+
+            <p class="shop-time">  
+
+                ⚡ 10–20 Minutes Delivery  
+
+            </p>  
+
+
+            <button  
+                onclick="showArabuMenu()">  
+
+                View Menu 🍽️  
+
+            </button>  
+
+
+        </div>  
+
+
+    </div>  
+
+
+</section>  
+
+
+
+<!-- ===============================  
+     ARABU HOTEL MENU  
+================================ -->  
+
+<section  
+
+    class="menu-section"  
+
+    id="arabuMenu">  
+
+
+    <h2>  
+
+        🍽️ ARABU HOTEL MENU  
+
+    </h2>  
+
+
+    <div class="menu-list">  
+
+
+
+        <!-- PAROTTA -->  
+
+        <div class="menu-item">  
+
+
+            <h3>  
+                🫓 Parotta  
+            </h3>  
+
+
+            <strong>  
+                ₹15  
+            </strong>  
+
+
+            <button  
+
+                onclick="addToCart(  
+                    'Parotta',  
+                    15  
+                )">  
+
+                Add to Cart 🛒  
+
+            </button>  
+
+
+        </div>  
+
+
+
+        <!-- CHICKEN BIRIYANI -->  
+
+        <div class="menu-item">  
+
+
+            <h3>  
+                🍗 Chicken Biriyani  
+            </h3>  
+
+
+            <strong>  
+                ₹150  
+            </strong>  
+
+
+            <button  
+
+                onclick="addToCart(  
+                    'Chicken Biriyani',  
+                    150  
+                )">  
+
+                Add to Cart 🛒  
+
+            </button>  
+
+
+        </div>  
+
+
+
+        <!-- CHICKEN RICE -->  
+
+        <div class="menu-item">  
+
+
+            <h3>  
+                🍗🍚 Chicken Rice  
+            </h3>  
+
+
+            <strong>  
+                ₹120  
+            </strong>  
+
+
+            <button  
+
+                onclick="addToCart(  
+                    'Chicken Rice',  
+                    120  
+                )">  
+
+                Add to Cart 🛒  
+
+            </button>  
+
+
+        </div>  
+
+
+
+        <!-- DOSAI -->  
+
+        <div class="menu-item">  
+
+
+            <h3>  
+                🥞 Dosai  
+            </h3>  
+
+
+            <strong>  
+                ₹50  
+            </strong>  
+
+
+            <button  
+
+                onclick="addToCart(  
+                    'Dosai',  
+                    50  
+                )">  
+
+                Add to Cart 🛒  
+
+            </button>  
+
+
+        </div>  
+
+
+
+        <!-- IDLY -->  
+
+        <div class="menu-item">  
+
+
+            <h3>  
+                🍽️ Idly — 1 Piece  
+            </h3>  
+
+
+            <strong>  
+                ₹6  
+            </strong>  
+
+
+            <button  
+
+                onclick="addToCart(  
+                    'Idly',  
+                    6  
+                )">  
+
+                Add to Cart 🛒  
+
+            </button>  
+
+
+        </div>  
+
+
+
+        <!-- CHICKEN NOODLES -->  
+
+        <div class="menu-item">  
+
+
+            <h3>  
+                🍜🍗 Chicken Noodles  
+            </h3>  
+
+
+            <strong>  
+                ₹120  
+            </strong>  
+
+
+            <button  
+
+                onclick="addToCart(  
+                    'Chicken Noodles',  
+                    120  
+                )">  
+
+                Add to Cart 🛒  
+
+            </button>  
+
+
+        </div>  
+
+
+    </div>  
+
+
+</section>  
+
+
+
+<!-- ===============================  
+     POPULAR FOODS  
+================================ -->  
+
+<section  
+
+    class="foods"  
+
+    id="food">  
+
+
+    <h2>  
+        🔥 Popular Foods  
+    </h2>  
+
+
+    <div class="food-list">  
+
+
+
+        <!-- CHICKEN BIRIYANI -->  
+
+        <div class="food-card">  
+
+
+            <div class="food-image">  
+                🍗🍚  
+            </div>  
+
+
+            <h3>  
+                Chicken Biriyani  
+            </h3>  
+
+
+            <p>  
+                Hot & Delicious Biriyani  
+            </p>  
+
+
+            <strong>  
+                ₹150  
+            </strong>  
+
+
+            <button  
+
+                onclick="addToCart(  
+                    'Chicken Biriyani',  
+                    150  
+                )">  
+
+                🛒 Add to Cart  
+
+            </button>  
+
+
+        </div>  
+
+
+
+        <!-- PAROTTA -->  
+
+        <div class="food-card">  
+
+
+            <div class="food-image">  
+                🫓  
+            </div>  
+
+
+            <h3>  
+                Parotta  
+            </h3>  
+
+
+            <p>  
+                Soft & Tasty Parotta  
+            </p>  
+
+
+            <strong>  
+                ₹15  
+            </strong>  
+
+
+            <button  
+
+                onclick="addToCart(  
+                    'Parotta',  
+                    15  
+                )">  
+
+                🛒 Add to Cart  
+
+            </button>  
+
+
+        </div>  
+
+
+
+        <!-- DOSAI -->  
+
+        <div class="food-card">  
+
+
+            <div class="food-image">  
+                🥞  
+            </div>  
+
+
+            <h3>  
+                Dosai  
+            </h3>  
+
+
+            <p>  
+                Fresh & Crispy Dosai  
+            </p>  
+
+
+            <strong>  
+                ₹50  
+            </strong>  
+
+
+            <button  
+
+                onclick="addToCart(  
+                    'Dosai',  
+                    50  
+                )">  
+
+                🛒 Add to Cart  
+
+            </button>  
+
+
+        </div>  
+
+
+
+        <!-- CHICKEN NOODLES -->  
+
+        <div class="food-card">  
+
+
+            <div class="food-image">  
+                🍜🍗  
+            </div>  
+
+
+            <h3>  
+                Chicken Noodles  
+            </h3>  
+
+
+            <p>  
+                Hot & Spicy Noodles  
+            </p>  
+
+
+            <strong>  
+                ₹120  
+            </strong>  
+
+
+            <button  
+
+                onclick="addToCart(  
+                    'Chicken Noodles',  
+                    120  
+                )">  
+
+                🛒 Add to Cart  
+
+            </button>  
+
+
+        </div>  
+
+
+    </div>  
+
+
+</section>  
+
+
+
+<!-- ===============================  
+     LOGIN SECTION  
+================================ -->  
+
+<section  
+
+    class="login-section"  
+
+    id="login">  
+
+
+    <h2>  
+        👤 Customer Login  
+    </h2>  
+
+
+    <input  
+
+        type="text"  
+
+        id="loginName"  
+
+        placeholder="Enter Your Name"  
+
+    >  
+
+
+    <input  
+
+        type="tel"  
+
+        id="loginPhone"  
+
+        placeholder="Enter Phone Number"  
+
+    >  
+
+
+    <button  
+
+        onclick="customerLogin()">  
+
+
+        🔐 Login  
+
+
+    </button>  
+
+
+    <p  
+
+        id="loginMessage">  
+
+
+    </p>  
+
+
+</section>  
+
+
+
+<!-- ===============================  
+     CART SECTION  
+================================ -->  
+
+<section  
+
+    class="cart-section"  
+
+    id="cart">  
+
+
+    <h2>  
+        🛒 Your Cart  
+    </h2>  
+
+
+
+    <!-- CUSTOMER DETAILS -->  
+
+    <div  
+
+        class="customer-details">  
+
+
+        <h3>  
+            📍 Delivery Details  
+        </h3>  
+
+
+        <input  
+
+            type="text"  
+
+            id="customerName"  
+
+            placeholder="Your Name"  
+
+        >  
+
+
+        <input  
+
+            type="tel"  
+
+            id="customerPhone"  
+
+            placeholder="Phone Number"  
+
+        >  
+
+
+        <textarea  
+
+            id="customerAddress"  
+
+            placeholder="Delivery Address"  
+
+        ></textarea>  
+
+
+    </div>  
+
+
+
+    <!-- CART ITEMS -->  
+
+    <div  
+
+        id="cartItems">  
+
+
+        <p>  
+            Your cart is empty. 🛒  
+        </p>  
+
+
+    </div>  
+
+
+
+    <!-- FOOD TOTAL -->  
+
+    <h3>  
+
+
+        🍽️ Food Total:  
+
+        ₹  
+
+        <span  
+
+            id="cartTotal">  
+
+            0  
+
+        </span>  
+
+
+    </h3>  
+
+
+
+    <!-- DELIVERY CHARGE -->  
+
+    <h3>  
+
+
+        🚚 Delivery Charge:  
+
+        ₹  
+
+        <span  
+
+            id="deliveryCharge">  
+
+            0  
+
+        </span>  
+
+
+    </h3>  
+
+
+
+    <!-- FINAL TOTAL -->  
+
+    <h2>  
+
+
+        💰 Final Total:  
+
+        ₹  
+
+        <span  
+
+            id="finalTotal">  
+
+            0  
+
+        </span>  
+
+
+    </h2>  
+
+
+
+    <!-- PLACE ORDER -->  
+
+    <button  
+
+        onclick="placeOrder()">  
+
+
+        ✅ Place Order  
+
+
+    </button>  
+
+
+</section>  
+
+
+
+<!-- ===============================  
+     FOOTER  
+================================ -->  
+
+<footer>  
+
+
+    <h3>  
+
+        🍔 NAMMA OORU KADAI  
+
+    </h3>  
+
+
+    <p>  
+
+        Namma Ooru  
+
+        •  
+
+        Namma Kadai  
+
+        •  
+
+        Namma Food  
+
+    </p>  
+
+
+    <p>  
+
+        ⚡ Fast Delivery  
+
+        |  
+
+        🍔 Fresh Food  
+
+        |  
+
+        ❤️ Local Love  
+
+    </p>  
+
+
+</footer>  
+
+
+
+<!-- ===============================  
+     JAVASCRIPT  
+================================ -->  
+
+<script  
+
+    src="script.js">  
+
+</script>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script src="script.js"></script>
+<script type="module" src="firebase.js"></script>
+</body>  </html>

@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Namma Ooru Kadai - Admin Panel</title>
+
+    <link rel="stylesheet"
+        href="admin.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- ===============================
+         ADMIN HEADER
+    ================================ -->
+
+    <header class="admin-header">
+
+        <div class="admin-logo">
+
+            🍔 NAMMA OORU KADAI
+
+            <span>
+                ADMIN PANEL
+            </span>
+
+        </div>
+
+
+        <button
+            onclick="adminLogout()">
+
+            🚪 Logout
+
+        </button>
+
+    </header>
+
+
+
+    <!-- ===============================
+         ADMIN LOGIN
+    ================================ -->
+
+    <section
+        class="admin-login"
+        id="adminLogin">
+
+
+        <h1>
+            🔐 Admin Login
+        </h1>
+
+
+        <input
+            type="text"
+            id="adminUsername"
+            placeholder="Admin Username">
+
+
+        <input
+            type="password"
+            id="adminPassword"
+            placeholder="Admin Password">
+
+
+        <button
+            onclick="adminLogin()">
+
+            🔐 Login
+
+        </button>
+
+
+        <p
+            id="adminLoginMessage">
+
+        </p>
+
+
+    </section>
+
+
+
+    <!-- ===============================
+         ADMIN DASHBOARD
+    ================================ -->
+
+    <main
+        class="dashboard"
+        id="dashboard">
+
+
+        <h1>
+            📊 Admin Dashboard
+        </h1>
+
+
+        <p class="welcome">
+
+            Welcome Admin 👋
+
+        </p>
+
+
+
+        <!-- ===============================
+             STATISTICS
+        ================================ -->
+
+        <div class="stats">
+
+
+            <div class="stat-card">
+
+                <h2>
+                    📦
+                </h2>
+
+                <h3>
+                    Total Orders
+                </h3>
+
+                <strong
+                    id="totalOrders">
+
+                    0
+
+                </strong>
+
+            </div>
+
+
+
+            <div class="stat-card">
+
+                <h2>
+                    ⏳
+                </h2>
+
+                <h3>
+                    Pending
+                </h3>
+
+                <strong
+                    id="pendingOrders">
+
+                    0
+
+                </strong>
+
+            </div>
+
+
+
+            <div class="stat-card">
+
+                <h2>
+                    👨‍🍳
+                </h2>
+
+                <h3>
+                    Preparing
+                </h3>
+
+                <strong
+                    id="preparingOrders">
+
+                    0
+
+                </strong>
+
+            </div>
+
+
+
+            <div class="stat-card">
+
+                <h2>
+                    💰
+                </h2>
+
+                <h3>
+                    Total Sales
+                </h3>
+
+                <strong>
+
+                    ₹<span
+                        id="totalSales">
+
+                        0
+
+                    </span>
+
+                </strong>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- ===============================
+             ORDER CONTROLS
+        ================================ -->
+
+        <div
+            class="order-controls">
+
+
+            <h2>
+                📦 Customer Orders
+            </h2>
+
+
+            <select
+                id="orderFilter"
+                onchange="filterOrders()">
+
+
+                <option
+                    value="all">
+
+                    All Orders
+
+                </option>
+
+
+                <option
+                    value="Pending">
+
+                    ⏳ Pending
+
+                </option>
+
+
+                <option
+                    value="Preparing">
+
+                    👨‍🍳 Preparing
+
+                </option>
+
+
+                <option
+                    value="Out for Delivery">
+
+                    🚚 Out for Delivery
+
+                </option>
+
+
+                <option
+                    value="Delivered">
+
+                    ✅ Delivered
+
+                </option>
+
+
+            </select>
+
+
+        </div>
+
+
+
+        <!-- ===============================
+             ORDERS LIST
+        ================================ -->
+
+        <div
+            id="ordersList"
+            class="orders-list">
+
+
+            <p>
+
+                No orders found. 📦
+
+            </p>
+
+
+        </div>
+
+
+    </main>
+
+
+
+    <!-- ===============================
+         ADMIN JAVASCRIPT
+    ================================ -->
+
+    <script
+        src="admin.js">
+
+    </script>
+
+
+</body>
+
+</html>
